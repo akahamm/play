@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>검 강화</title>
+<meta name="theme-color" content="#2b1d12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="검 강화">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="res/icon180.png">
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="title" class="scr on">
+    <div class="tbg"></div>
+    <div class="rays"></div>
+    <h1 class="logo"><span>검</span><span>강화</span></h1>
+    <p class="tsub">전설의 검을 벼려라</p>
+    <div class="tbtns">
+      <button class="big" id="tStart">시작</button>
+      <button class="link" id="tNew" hidden>처음부터 새로</button>
+    </div>
+  </section>
+
+  <section id="game" class="scr">
+    <div class="gbg"></div>
+    <header class="top">
+      <span class="money"><img src="res/아이콘/금화.webp" alt=""><b id="money">0</b></span>
+      <span class="best" id="best">최고 +0</span>
+      <button class="menu" id="bMenu" aria-label="메뉴">☰</button>
+    </header>
+    <div class="head"><b class="stage" id="stage">+0</b> <span class="name" id="name">낡은 쇠칼</span></div>
+    <main class="area" id="area">
+      <div class="halo" id="halo"></div>
+      <div class="burst" id="burst"></div>
+      <div class="flame" id="flame"></div>
+      <img id="sword" class="sword" src="res/검/c00.webp" alt="">
+      <div class="result" id="result"></div>
+    </main>
+    <div class="val" id="valBox"><img src="res/아이콘/금화.webp" alt=""><b id="val">0</b></div>
+    <div class="odds"><span id="pOk">성공 97%</span><span class="risk" id="pRisk"></span></div>
+    <div class="items">
+      <button class="chip" id="bShield"><img src="res/아이콘/방지권.webp" alt="">방지권 <b id="shield">0</b></button>
+      <button class="chip" id="bBless"><img src="res/아이콘/축복권.webp" alt="">축복권 <b id="bless">0</b></button>
+    </div>
+    <div class="btns">
+      <button class="btn shop" id="bShop"><img src="res/아이콘/돈주머니.webp" alt=""><span>상점</span></button>
+      <button class="btn sell" id="bSell"><span>판매</span></button>
+      <button class="btn go" id="bGo"><span>강화</span><small id="cost">50</small></button>
+    </div>
+  </section>
+  <canvas id="fx"></canvas>
+  <div class="flash" id="flash"></div>
+</div>
+<div class="sheet" id="sheet" hidden><div class="sbox"><div class="shead"><b id="sTitle"></b><button id="sClose" aria-label="닫기">✕</button></div><div class="sbody" id="sBody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
